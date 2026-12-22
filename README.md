@@ -1,4 +1,3 @@
-```markdown
 # 🚀 AI Coding Agent
 
 <h1 align="center">💻 AI Coding Agent</h1>
@@ -59,7 +58,6 @@
                             |
                             ▼
                       workspace/ Directory
-```
 
 ## 🧰 Tech Stack
 
