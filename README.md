@@ -42,7 +42,7 @@
 
 ## 🏗️ Architecture
 
-```text
+
        Streamlit Web UI (app.py)      Terminal CLI (main.py)
                   \                          /
                    \                        /
